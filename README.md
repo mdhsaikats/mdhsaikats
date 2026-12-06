@@ -28,22 +28,6 @@
 
 <br/>
 
-<div align="center">
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  💻 Backend         →  Go  •  Node.js  •  Python             │
-│  🌐 Frontend        →  React  •  JavaScript  •  HTML  •  CSS │
-│  🗄️ Databases       →  PostgreSQL  •  MySQL  •  Redis        │
-│  ⚙️ Infrastructure  →  Docker  •  Linux  •  Git              │
-│  🤖 AI / ML         →  RAG  •  LLMs  •  Embeddings  •  Local │
-└──────────────────────────────────────────────────────────────┘
-```
-
-</div>
-
-<br/>
-
 ## 🚀 What I'm Into
 
 <table>
@@ -128,12 +112,13 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mdhsaikats&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" height="180" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdhsaikats&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=58a6ff" height="180" alt="Top languages" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mdhsaikats&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" height="180" alt="GitHub streak" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Repos per language" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" alt="Productive time" />
 </p>
 
 <br/>
