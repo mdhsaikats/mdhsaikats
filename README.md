@@ -137,6 +137,20 @@
   </a>
 </p>
 
+## 🧩 Problem Solving
+
+<p align="center">
+  <a href="https://www.beecrowd.com.br/">
+    <img src="./assets/beecrowd-stats.svg" alt="beecrowd Statistics" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.beecrowd.com.br/">
+    <img src="https://img.shields.io/badge/beecrowd-Problem%20Solving-6A5ACD?style=for-the-badge" alt="beecrowd" />
+  </a>
+</p>
+
 <br/>
 
 ## 🌐 Connect With Me
