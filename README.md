@@ -123,21 +123,34 @@
 
 <br/>
 
-## 🏆 Competitive Programming
+
+<h2>🏆 Competitive Programming</h2>
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <h3>Codeforces</h3>
       <a href="https://codeforces.com/profile/MorkS">
-        <img src="https://codeforces-readme-stats.vercel.app/api/card?username=MorkS" alt="Codeforces Stats" width="100%">
+        <img src="https://codeforces-readme-stats.vercel.app/api/card?username=MorkS" width="100%" alt="Codeforces Stats">
       </a>
       <br><br>
       <a href="https://codeforces.com/profile/MorkS">
         <img src="https://img.shields.io/badge/Codeforces-MorkS-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white">
       </a>
     </td>
-    <td width="50%" align="center" valign="top">
+
+    <td width="33%" align="center" valign="top">
+      <h3>LeetCode</h3>
+      <a href="https://leetcode.com/u/mdhsaikats/">
+        <img src="https://leetcard.jacoblin.cool/mdhsaikats?theme=dark&font=JetBrains_Mono&ext=activity" width="100%" alt="LeetCode Stats">
+      </a>
+      <br><br>
+      <a href="https://leetcode.com/u/mdhsaikats/">
+        <img src="https://img.shields.io/badge/LeetCode-mdhsaikats-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
+      </a>
+    </td>
+
+    <td width="33%" align="center" valign="top">
       <h3>beecrowd</h3>
       <a href="https://judge.beecrowd.com/en/profile/890952">
         <img src="https://img.shields.io/badge/beecrowd-890952-6A5ACD?style=for-the-badge&logo=code&logoColor=white">
@@ -149,6 +162,7 @@
     </td>
   </tr>
 </table>
+
 
 <br/>
 
