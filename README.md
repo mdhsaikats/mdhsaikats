@@ -123,7 +123,6 @@
 
 <br/>
 
-
 <h2>🏆 Competitive Programming</h2>
 
 <table>
@@ -135,7 +134,7 @@
       </a>
       <br><br>
       <a href="https://codeforces.com/profile/MorkS">
-        <img src="https://img.shields.io/badge/Codeforces-MorkS-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white">
+        <img src="https://img.shields.io/badge/Codeforces-MorkS-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Profile">
       </a>
     </td>
 
@@ -146,14 +145,14 @@
       </a>
       <br><br>
       <a href="https://leetcode.com/u/mdhsaikats/">
-        <img src="https://img.shields.io/badge/LeetCode-mdhsaikats-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
+        <img src="https://img.shields.io/badge/LeetCode-mdhsaikats-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile">
       </a>
     </td>
 
     <td width="33%" align="center" valign="top">
       <h3>beecrowd</h3>
       <a href="https://judge.beecrowd.com/en/profile/890952">
-        <img src="https://img.shields.io/badge/beecrowd-890952-6A5ACD?style=for-the-badge&logo=code&logoColor=white">
+        <img src="https://img.shields.io/badge/beecrowd-890952-6A5ACD?style=for-the-badge&logo=code&logoColor=white" alt="beecrowd Profile">
       </a>
       <br><br>
       <a href="https://judge.beecrowd.com/en/profile/890952">
@@ -162,7 +161,6 @@
     </td>
   </tr>
 </table>
-
 
 <br/>
 
