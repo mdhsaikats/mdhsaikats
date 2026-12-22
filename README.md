@@ -125,31 +125,30 @@
 
 ## 🏆 Competitive Programming
 
-<p align="center">
-  <a href="https://codeforces.com/profile/MorkS">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=MorkS" alt="Codeforces Stats" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://codeforces.com/profile/MorkS">
-    <img src="https://img.shields.io/badge/Codeforces-MorkS-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Profile" />
-  </a>
-</p>
-
-## 🧩 Problem Solving
-
-<p align="center">
-  <a href="https://www.beecrowd.com.br/">
-    <img src="./assets/beecrowd-stats.svg" alt="beecrowd Statistics" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.beecrowd.com.br/">
-    <img src="https://img.shields.io/badge/beecrowd-Problem%20Solving-6A5ACD?style=for-the-badge" alt="beecrowd" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>Codeforces</h3>
+      <a href="https://codeforces.com/profile/MorkS">
+        <img src="https://codeforces-readme-stats.vercel.app/api/card?username=MorkS" alt="Codeforces Stats" width="100%">
+      </a>
+      <br><br>
+      <a href="https://codeforces.com/profile/MorkS">
+        <img src="https://img.shields.io/badge/Codeforces-MorkS-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white">
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>beecrowd</h3>
+      <a href="https://judge.beecrowd.com/en/profile/890952">
+        <img src="https://img.shields.io/badge/beecrowd-890952-6A5ACD?style=for-the-badge&logo=code&logoColor=white">
+      </a>
+      <br><br>
+      <a href="https://judge.beecrowd.com/en/profile/890952">
+        View My beecrowd Profile →
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
