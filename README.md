@@ -123,6 +123,22 @@
 
 <br/>
 
+## 🏆 Competitive Programming
+
+<p align="center">
+  <a href="https://codeforces.com/profile/MorkS">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=MorkS" alt="Codeforces Stats" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://codeforces.com/profile/MorkS">
+    <img src="https://img.shields.io/badge/Codeforces-MorkS-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Profile" />
+  </a>
+</p>
+
+<br/>
+
 ## 🌐 Connect With Me
 
 <p align="center">
